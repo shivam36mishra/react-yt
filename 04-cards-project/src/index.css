@@ -1,0 +1,100 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  /*color: white;*/
+}
+body{
+  height: 100%;
+  width: 100%;
+}
+.parents{
+  min-height: 100vh;
+  width: 100%;
+  background-color: black;
+  padding: 30px;
+  display: flex;
+  gap :30px;
+  flex-wrap: wrap;
+}
+.card{
+  height: 270px;
+  width: 220px;
+  background-color: white;
+  border-radius: 20px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.card .top{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.card img{
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  border: 1px solid white;
+ 
+}
+.card button{
+  display: flex;
+  align-items: center;
+  padding: 4px 8px;
+  font-size: 14;
+  border-radius: 5px;
+  border: 1px solid white;
+}
+.card .bottom{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 10px;
+  font-size: 10px;
+}
+.bottom h3{
+  font-size: 15px;
+}
+.card .bottom button{
+  border-top: 1px solid white;
+  background-color: black;
+  padding: 5px 10px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  color: white;
+  font-weight: 600;
+}
+.center{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.center h3{
+  font-size: 16px;
+  font-weight: 500;
+}
+.center h3 spam{
+  font-size: 8px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.center h2{
+  font-size: 16px;
+}
+.center .tag{
+  display: flex;
+  gap: 20px;
+  margin-top: 10px;
+}
+.center .tag h4{
+  font-size: 10px;
+  background-color: gray;
+  color: black;
+  font-weight: 500;
+  padding: 3px 6px;
+  border-radius: 5px;
+}

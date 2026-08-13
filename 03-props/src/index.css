@@ -1,0 +1,39 @@
+*{
+  color: darkblue;
+}
+body{
+  height: 100%;
+  width: 100%;
+  background-color: bisque;
+}
+.parent{
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  border-radius: 10px;
+  background-color: rgb(77, 73, 53);
+}
+.card{
+  width: 200px;
+  border: 1px solid red;
+  padding: 30px;
+  text-align: center;
+}
+.card img{
+  height: 100px;
+  width: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+
+}
+.card p{
+  margin: 20px 0;
+}
+.card button{
+  padding: 10px 20px;
+  background-color: azure;
+  color: black;
+  border: none;
+  border-radius: 5px;
+}

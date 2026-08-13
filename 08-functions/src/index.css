@@ -1,0 +1,32 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  height: 100%;
+  width: 100%;
+}
+button{
+  margin: 10px;
+}
+.box{
+  height: 100px;
+  width: 100px;
+  background-color: red;
+}
+.page1{
+  height: 100vh;
+  width: 100%;
+  background-color: antiquewhite;
+}
+.page2{
+  height: 100vh;
+  width: 100%;
+  background-color: rgb(49, 62, 196);
+}
+.page3{
+  height: 100vh;
+  width: 100%;
+  background-color: rgb(183, 25, 52);
+}
